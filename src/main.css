@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+    --color-burgundy: #7A1F3D;
+    --color-burgundy-dark: #5C1730;
+    --color-burgundy-light: #A83B5B;
+
+    --color-cream: #FFF8F0;
+    --color-cream-dark: #F3E5D8;
+    --color-brown: #6B5555;
+}
